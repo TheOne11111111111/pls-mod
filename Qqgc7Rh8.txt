@@ -1,0 +1,45 @@
+{
+  "version": "25-26",
+  "teams": [
+    {
+      "name": "Arsenal",
+      "overall": 99,
+      "players": [
+        {
+          "id": 999001,
+          "name": "Aaron AuraKing",
+          "skin": "Black",
+          "position": "ST",
+          "overall": 100,
+          "pace": 100,
+          "shooting": 100,
+          "passing": 100,
+          "dribbling": 100,
+          "defending": 100,
+          "physical": 100,
+          "playstyle": "King of Aura Shot"
+        }
+      ]
+    },
+    {
+      "name": "Paris SG",
+      "overall": 99,
+      "players": [
+        {
+          "id": 999002,
+          "name": "Canon King",
+          "skin": "Black",
+          "position": "ST",
+          "overall": 100,
+          "pace": 100,
+          "shooting": 100,
+          "passing": 100,
+          "dribbling": 100,
+          "defending": 100,
+          "physical": 100,
+          "playstyle": "Canon King Shot"
+        }
+      ]
+    }
+  ]
+}
